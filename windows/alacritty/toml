@@ -1,0 +1,27 @@
+[terminal]
+osc52 = "CopyPaste"
+# copy or paste
+[mouse]
+bindings = [
+	{mouse = "Right", mods = "None", action = "Copy"},
+	{mouse = "Right", mods = "Control", action = "Paste"}
+]
+# cretate new windows
+[keyboard]
+bindings = [
+	{key = "N", mods = "Control | shift", action = "CreateNewWindow"}
+]
+# need download nerd font or use other font
+[font]
+normal = {
+	family = "JetBrainsMono Nerd Font",
+	style = "Regular"
+}
+bold = {
+	family = "JetBrainsMono Nerd Font",
+	style = "Bold"
+}
+italic = {
+	family = "JetBrainsMono Nerd Font",
+	style = "Italic"
+}
